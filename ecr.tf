@@ -10,3 +10,16 @@ resource "aws_ecr_repository" "rocketseat-rafael-ci-api" {
     IAC = true
   }
 }
+
+resource "aws_ecr_repository" "rocketseat-rafael-ci-api2" {
+  name                 = "rocketseat-rafael-ci2"
+  image_tag_mutability = "MUTABLE"
+
+  image_scanning_configuration {
+    scan_on_push = true
+  }
+
+  tags = {
+    IAC = true
+  }
+}
